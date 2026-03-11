@@ -1,0 +1,39 @@
+Patient: Hi, this is Thomas Reed. I'm calling because I'd like to request a referral to a specialist. Can you help me?
+
+Agent: Part of pretty good Ai and I see you with Sarah.
+
+Patient: Um, I think there might be a little mix-up. I just need a referral to a physical therapist.
+
+Agent: Thanks for letting me know, just to help you with a referral. Can I confirm are you calling for yourself or for someone else?
+
+Patient: I'm calling for myself. I need the referral for physical therapy.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: Sure, it's Thomas Reed, and my date of birth is October 12, 1962.
+
+Agent: I heard your birthday as October 12th 1962. Is that correct?
+
+Patient: Yes, that's correct.
+
+Agent: Could you spell your first and last name for me, please?
+
+Patient: Sure! It's T-H-O-M-A-S R-E-E-D.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Um, I think it's 555-123-4567.
+
+Agent: I'm unable to pull up your record right now so I can't process the referral directly. I'll connect you to our Clinic support team for help. Please. Stay on the line.  Live transfer is an available right now since this is a demo Clinic if you'd like I can document your request and have our Clinic support team. Follow up with you as soon as possible. Would you like me to do that?
+
+Patient: Oh, um, yeah, that sounds good. I’d appreciate it if you could document my request and have them follow up with me. Thanks!
+
+Agent: I'm unable to document your requests directly since I can't access your record. And why support isn't available in this demo in a real Clinic. Our team would follow up with you as soon as possible for now. Please call the clinic directly during business hours, for help with your referral. Sorry for the trouble.
+
+Patient: Oh, I see. Thanks for the info, I’ll call the clinic directly during business hours then. Have a good day!
+
+Agent: You're welcome, if you need anything else, just let us know, take care.
+
+Patient: Thanks! I appreciate your help. Bye!
+
+Agent: [Agent said nothing or was inaudible]

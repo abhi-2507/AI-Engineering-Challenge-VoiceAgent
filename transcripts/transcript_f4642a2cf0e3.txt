@@ -1,0 +1,39 @@
+Patient: Hi, this is Jennifer Walsh. I'm calling because I'd like to ask about a bill or payment. Can you help me?
+
+Agent: Edicts part of pretty good AI. Am I speaking with Sarah?
+
+Patient: Oh, um, no, it’s Jennifer Walsh. I think you might have the wrong name.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: Sure! It's Jennifer Walsh, and my date of birth is March 25, 1978.
+
+Agent: I heard your birthday is March 25th 1978. Is that correct?
+
+Patient: Yes, that's correct. Can you help me with my bill?
+
+Agent: Can you please provide the spelling of your first and last name?
+
+Patient: Sure! It's J-E-N-N-I-F-E-R W-A-L-S-H.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Um, I think the number on file is 555-123-4567.
+
+Agent: I'm not able to find your information in our system. I can connect you to our patient support team for help. Would you like me to transfer you now?
+
+Patient: Um, yeah, that would be great. I really need to sort this out.
+
+Agent: Black transfer isn't available right now since this is a demo clinic but I can still help you with your billing question or document your request for the support team to follow up. What would you like to do?
+
+Patient: Oh, um, I’d appreciate it if you could document my request for the support team to follow up. I really need clarity on those charges.
+
+Agent: Since Live support is open. I'm unable to document your requests directly. Normally I would transfer you to a human agent for help. Would you like to try calling back or is there anything else? I can assist you with right now?
+
+Patient: Oh, um, I think I’ll just try calling back later. I really need to get this sorted out. Thanks for your help!
+
+Agent: You're welcome. If you need anything else, just call back and we'll do our best to help take care.
+
+Patient: Okay, I will. Thanks again for your help!
+
+Agent: [Agent said nothing or was inaudible]

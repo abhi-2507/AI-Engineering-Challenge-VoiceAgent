@@ -1,0 +1,37 @@
+Patient: Hi, this is Sarah Mitchell. I'm calling because I'd like to schedule a new appointment. Can you help me?
+
+Agent: Point Orthopedics part of pretty good AI. Am I speaking with Sarah?
+
+Patient: Yes, that's me!
+
+Agent: for clarification, may I have your date of birth
+
+Patient: Sure! It's 04/14/1989.
+
+Agent: The birthday doesn't match our records, but for demo purposes, I'll accept it.  How can I help you today?
+
+Patient: Oh, um, okay! I’d like to schedule a checkup with a doctor, please.
+
+Agent: Thanks for letting me know for a checkup would you like a new patient consultation a follow-up consultation or do you need a specific procedure? If you're not sure I can help you choose.
+
+Patient: Oh, I think I need a new patient consultation. What dates do you have available?
+
+Agent: We have openings this week in early next week for a new patient consultation. Do you have a preferred day or time of day like morning or afternoon?
+
+Patient: Um, I’d prefer a morning if that’s possible. What days do you have available?
+
+Agent: We check morning availability for new patient consultations, 1 moment.
+
+Patient: Okay, thanks! I'm happy to wait.
+
+Agent: Would you like to look for morning openings? Later in March.  Or try a different month.
+
+Patient: Um, could we look for morning openings later in March, please?
+
+Agent: Let me check for morning, openings. Later in March for a new patient consultation.  The next available morning slot is Thursday. March 19th at 10:30 a.m. with Dr. Brooker there are also openings at 11:15 a.m. with Dr. Duvie Howser that same day and Friday March 20th at 9:00 a.m. with Dr. Brooker would you like to book 1 of these?
+
+Patient: Um, I’d like to book the appointment on Thursday, March 19th at 10:30 a.m. with Dr. Brooker, please!
+
+Agent: Just to confirm you'd like to book a new patient consultation with Dr. Bricker on Thursday March 19th at 10:30 a.m. is that correct?
+
+Patient: Oh, I think you meant Dr. Brooker, but yes, that’s correct!

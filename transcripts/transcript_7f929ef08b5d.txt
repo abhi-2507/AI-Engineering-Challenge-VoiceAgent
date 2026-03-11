@@ -1,0 +1,53 @@
+Patient: Hi, this is Michael Brown. I'm calling because I'd like to needs appointment as soon as possible. Can you help me?
+
+Agent: Part of pretty good. AI. Am I speaking with Sarah?
+
+Patient: Um, no, it's Michael Brown. I really need an appointment soon, if possible.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: It's Michael Brown, and my date of birth is December 7th, 1990.
+
+Agent: I heard your birthday is December. 7th 1990. Is that correct?
+
+Patient: Yeah, that's right. I really need to get in soon, though.
+
+Agent: Can you please spell your first and last name for me?
+
+Patient: Sure, it's M-I-C-H-A-E-L B-R-O-W-N.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Um, I think it’s just my cell, which is 555-123-4567.
+
+Agent: I'm not able to find your information in our system. I'll connect you to our patient support team so they can help you schedule your appointment. Please stay on the line.  Live transfer isn't available right now since this is a demo clinic but I can still help you with general questions or information about scheduling, would you like to hear about our appointment options or providers?
+
+Patient: Um, yeah, could you tell me about the appointment options? I really need to see someone soon.
+
+Agent: We offer, new patient, consultations follow-up, visits, procedure appointments, and physical therapy sessions, new patient, consultations are a 45-minute visit to review your concerns and plan. Next steps. Would you like to schedule a new patient consultation?
+
+Patient: Uh, yes, I’d like to schedule that new patient consultation as soon as possible. What dates do you have available?
+
+Agent: If I couldn't find you at our system, I'm unable to book the appointment directly for new patients. Our support team usually helps set up your account and schedule your first visit. You can call the clinic during business hours or I can share the clinics address and hours if you'd like. Would you like that information?
+
+Patient: Um, yeah, can you give me the clinic's address and hours? I really need to get this sorted out.
+
+Agent: Pivot Point Orthopedics is at 220 Athens Way Nashville, our hours are 9:00 a.m. to 4:00 p.m. Monday, Tuesday, and Thursday, 12:00 p.m. to 7:00 p.m. Wednesday. And 9:00 a.m. to 12:00 p.m. Friday for new patients, please call during those hours. So, our team can help set up your account and get you scheduled quickly.
+
+Patient: Okay, thanks for the info. So, I’ll call back during those hours to get this sorted. I really appreciate your help!
+
+Agent: You're welcome. When you call back, just let them know. You're a new patient, a lot of schedule as soon as possible.  Hope you get seen soon.
+
+Patient: Thanks! I will do that. I really appreciate your help and hope to get in soon.
+
+Agent: Glad I can help wishing you a quick appointment in a smooth. Visit.
+
+Patient: Thanks! I appreciate that. Have a good day!
+
+Agent: Take care and have a great day.
+
+Patient: You too! Bye!
+
+Agent: [Agent said nothing or was inaudible]
+
+Patient: Um, hello? Are you still there?

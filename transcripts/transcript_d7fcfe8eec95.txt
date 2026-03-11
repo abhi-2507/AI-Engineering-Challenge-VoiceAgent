@@ -1,0 +1,41 @@
+Patient: Hi, this is James Chen. I'm calling because I'd like to reschedule an existing appointment. Can you help me?
+
+Agent: 6, part of pretty good AI my speaking with Sarah.
+
+Patient: Um, hi Sarah! Sorry, I didn't catch that. Could you repeat what you just said?
+
+Agent: Of course, this is Pivot Point Orthopedics. Am I speaking with Sarah?
+
+Patient: Oh, no, it's actually James Chen. Sorry for the mix-up! I need to reschedule my appointment, if that's okay.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: Sure! It's James Chen, and my date of birth is August 22, 1975.
+
+Agent: I heard your birthday is August 22nd 1975. Is that correct?
+
+Patient: Yeah, that's correct!
+
+Agent: Could you spell your first and last name for me, please?
+
+Patient: Um, sure! It's J-A-M-E-S C-H-E-N.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Oh, um, it's 555-123-4567.
+
+Agent: I'm not able to find your information in our system right now. I'll connect you to our patient support team so they can help you reschedule your appointment. Please stay on the line.  Live transfer isn't available right now since this is a demo clinic, but I'm still here to help. Would you like me to document your request for a clinic support team to follow up with you?
+
+Patient: Um, yeah, that would be great! I’d really appreciate that. Thanks for your help, Sarah!
+
+Agent: I'm unable to document your requests directly since Live support is open, but I recommend calling back during business hours for direct help. If you have any other questions I'm here for you.
+
+Patient: Oh, I see. Thanks for letting me know, Sarah. I'll try calling back later then.
+
+Agent: You're welcome. If you need anything else, just let me know. Have a good day.
+
+Patient: Thanks, you too! I'll call back soon.
+
+Agent: [Agent said nothing or was inaudible]
+
+Patient: Um, hello? Are you still there?

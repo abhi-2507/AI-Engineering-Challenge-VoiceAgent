@@ -1,0 +1,45 @@
+Patient: Hi, this is Robert Williams. I'm calling because I'd like to request a medication refill. Can you help me?
+
+Agent: Edicts part of pretty good AI. Am I speaking with Sarah?
+
+Patient: Um, no, it's Robert Williams. Sorry about that. I need a refill for my blood pressure medication.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: Sure, it's Robert Williams, and my date of birth is 02/19/1968.
+
+Agent: I virgin birthday as February 19th. 1968 is that correct?
+
+Patient: Um, yeah, that's correct.
+
+Agent: Could you spell your first and last name for me, please?
+
+Patient: Sure, it's R-O-B-E-R-T, and W-I-L-L-I-A-M-S.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Uh, I believe it's 555-1234.
+
+Agent: Can you please provide your phone number in the format plus 1? 2X
+
+Patient: Oh, sorry about that! It's plus one, five-five-five, one-two-three-four.
+
+Agent: That phone number appears to be incomplete, please. Provide your full 10-digit phone number in the format plus 1.
+
+Patient: Oh, my bad! It's plus one, five-five-five, one-two-three, four-five-six-seven.
+
+Agent: I'm not able to find your information in our system. I'll connect you to our Clinic support team so they can help with your medication. Refill, please stay on the line,  Live transfer isn't available right now since this is a demo Clinic if you'd like I can document your request for our Clinic support team to follow up as soon as possible. Would you like me to do that?
+
+Patient: Um, yeah, that sounds good. Please document my request for the refill.
+
+Agent: Since I can't create a handoff while Live support is open. I recommend calling back during business hours or visiting the clinic for help with your refill.  Is there anything else I can help you with right now?
+
+Patient: Um, no, that's all for now. Thanks for your help!
+
+Agent: You're welcome. If you need anything else, just give us a call, have a good day.
+
+Patient: Thanks, you too!
+
+Agent: [Agent said nothing or was inaudible]
+
+Patient: Um, hello? Did you say something?

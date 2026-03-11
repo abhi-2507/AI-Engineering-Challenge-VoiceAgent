@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.wav
+audio/generated/
+# Keep recordings/*.mp3 for submission (do not ignore)

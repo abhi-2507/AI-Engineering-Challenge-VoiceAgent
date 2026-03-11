@@ -1,0 +1,20 @@
+# Telephony
+twilio>=8.0.0
+
+# Web server
+flask>=3.0.0
+flask-sockets>=0.2.1
+gevent>=23.0.0
+
+# LLM
+openai>=1.0.0
+
+# TTS
+elevenlabs>=1.0.0
+
+# Audio
+pydub>=0.25.0
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0

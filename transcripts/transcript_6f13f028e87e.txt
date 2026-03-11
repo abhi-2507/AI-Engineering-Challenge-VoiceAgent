@@ -1,0 +1,43 @@
+Patient: Hi, this is David Kim. I'm calling because I'd like to ask if they accept their insurance. Can you help me?
+
+Agent: Part of pretty good. AI. Am I speaking with Sarah?
+
+Patient: Uh, no, it's David Kim. I just wanna know if you accept Kaiser Permanente.
+
+Agent: Thanks for letting me, know, David Pivot Point Orthopedics, accepts most insurance plans, but I'll need to check specifically about Kaiser Permanente, 1 moment, while I look that up for you.  I'll need to confirm a bit more information before I can check your insurance details. May, I verify your identity to continue.
+
+Patient: Sure, what do you need to verify?
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: It's David Kim, and my date of birth is September 28, 1980.
+
+Agent: I heard your birthday as September 28th, 1980. Is that correct?
+
+Patient: Yeah, that's correct.
+
+Agent: Could you spell your first and last name for me, please?
+
+Patient: Sure, it’s D-A-V-I-D K-I-M.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Uh, I don't have that on hand. I usually just use my cell.
+
+Agent: I'm unable to verify your information in our system right now. I'll connect you to our patient support team so they can help with your insurance question. Please stay on the line.  Live transfer isn't available right now. Since this is a demo clinic in a real situation you'd be connected to a human for help. If you have other questions about the clinic or want to schedule an appointment, I can help with that.
+
+Patient: Oh, um, okay. I really just wanted to know about the insurance first before scheduling.
+
+Agent: I understand, I don't have a way to confirm Kaiser Permanente, coverage directly. But Pivot Point Orthopedics, does accept most major insurance plans for a definite answer. The clinic support team can confirm your specific plan when they're available? Would you like to leave your question for a call back? Or is there anything else I can help with right now?
+
+Patient: Um, I guess I’ll just wait for a call back then. I’d really like to make sure about the insurance before scheduling anything. Thanks for helping me out!
+
+Agent: Since I can't verify your information or create a case right now, your best option is to call the clinic directly during business hours for a clear answer about Kaiser Permanente. Sorry I couldn't resolve this for you today. If you have any other questions I'm here to help.
+
+Patient: Oh, okay, I understand. I’ll try calling them directly during business hours. Thanks for your help!
+
+Agent: You're welcome, David.  If you need anything else about the clinic or appointments, just let me know. Have a good day.
+
+Patient: Thanks, I appreciate it! You have a good day too!
+
+Agent: [Agent said nothing or was inaudible]

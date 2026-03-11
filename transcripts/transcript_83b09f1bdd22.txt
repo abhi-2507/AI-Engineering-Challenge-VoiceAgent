@@ -1,0 +1,41 @@
+Patient: Hi, this is Sarah Mitchell. I'm calling because I'd like to schedule a new appointment. Can you help me?
+
+Agent: I can help you with appointments. Would you like to create a demo patient profile? First, I just need your first and last name to get started.
+
+Patient: Oh, I already gave you my name. It's Sarah Mitchell. Do I need to provide anything else?
+
+Agent: Your patient profile is set up in your date of birth is July. 4th 2000. How may I help you today?
+
+Patient: Um, I think there’s a mistake. My date of birth is 04/14/1989. Can I schedule a checkup appointment?
+
+Agent: Thanks for clarifying. Your date of birth is April 14th. 1989 for a checkup do you want a new patient consultation a follow-up? A procedure or a physical therapy session? If you're not sure, I can explain the options.
+
+Patient: Oh, I just need a regular checkup, so I guess that would be a new patient consultation?
+
+Agent: A new patient consultation is perfect for a regular checkup, do you have a preferred provider or day for your appointment? Or should I check the soonest available options?
+
+Patient: Um, I don’t have a preferred provider, so yeah, checking the soonest available options sounds good!
+
+Agent: Let me check the soonest available. New patient consultation for you 1 moment.  There are any openings for a new patient consultation in the next week, would you like to look for available times later in March or try a different month?
+
+Patient: Oh, um, let’s look for available times later in March then. That works for me!
+
+Agent: Let me check for available. New patient, consultations later in March, the phase 1 moment.
+
+Patient: Okay, thanks! I'm ready whenever you are.
+
+Agent: To confirm you'd like to book Tuesday, March 17th at 2:15 p.m. with Dr. Dubia Hower for your new patient consultation.  Is that correct? And could you briefly share the reason for your visit?
+
+Patient: Yes, that’s correct! I’m just coming in for a regular checkup.
+
+Agent: Your appointment is set for Tuesday, March, 17th at 2:15 p.m. with Dr. Dudy Howser, please pray to government, issued photo ID and your insurance card. Would you like a text reminder for your appointment?
+
+Patient: Yes, a text reminder would be great! Thanks for your help!
+
+Agent: You'll get a text reminder soon, if you need anything else, just let me know. Have a great day.
+
+Patient: Thanks so much! I appreciate your help. You too, have a great day!
+
+Agent: [Agent said nothing or was inaudible]
+
+Patient: Um, hello? Did you just say something?

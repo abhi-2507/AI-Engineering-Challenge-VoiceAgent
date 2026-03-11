@@ -1,0 +1,51 @@
+Patient: Hi, this is Steven Clark. I'm calling because I'd like to make a complaint about service. Can you help me?
+
+Agent: Edex part of pretty good AI. Am I speaking with Sarah?
+
+Patient: No, this is Steven Clark. I need to talk to someone about my last visit, it was really frustrating.
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: It's Steven Clark, and my date of birth is June 30, 1970.
+
+Agent: I've heard your birthday is June 30th 1970. Is that correct?
+
+Patient: Yeah, that's correct. I just want to talk to someone about the long wait I had during my last visit.
+
+Agent: I can connect you to our patient support team. However, I'm a pretty good Ai and can do many of the things in operator can do you want to give me a try?
+
+Patient: Um, no, I really just want to speak to a manager or someone who can address this issue directly. It was pretty frustrating waiting so long.
+
+Agent: This is a demo clinic so live, transfer isn't available right now in a real critic. I would connect you to a manager or support team if you'd like I can document your feedback and make sure our Clinic support team follows up with you as soon as possible. Would you like me to do that?
+
+Patient: Um, yeah, I guess that works. Just make sure someone follows up with me about the wait, please. It was really unacceptable.
+
+Agent: I'm unable to document your requests directly because I couldn't verify your patient record and live transfer isn't available in this demo in a real Clinic. Your feedback would be sent to the support team right away. If you have any other details you'd like to share, I can note them here for the team to review.
+
+Patient: I’m not sure I understand why you can’t verify my record. Can you just take down my complaint about the long wait? It was really unacceptable, and I want someone to hear about it.
+
+Agent: I understand your frustration. I'm unable to assess your patient record right now, so I can't submit your complaint directly to the clinic team in a real Clinic. Your feedback would be sent to the right people for follow-up. If you'd like, you can call the clinic directly during business hours, for immediate help,
+
+Patient: I just don’t get why you can’t verify my record. This is really frustrating. I’ll think about calling the clinic directly, but I really wanted this addressed now.
+
+Agent: I'm sorry, this has been so frustrating. I wish I could help more but I'm unable to verify your record or send your feedback directly at this time. If you decide to call the clinic, they'll be able to address your concerns right away.
+
+Patient: I appreciate that, but it’s really disappointing I can’t resolve this now. I’ll think about calling, but I just wanted to make sure my experience was heard.
+
+Agent: I understand and I'm sorry for the inconvenience, your feedback matters and I wish I could do more right now. If you decide to call the clinic, they'll be ready to help if there's anything else I can try for you. Just let me know.
+
+Patient: I appreciate that, but it's just really frustrating. I feel like my concerns aren't being taken seriously. I’ll think about calling the clinic, but I really hope someone reaches out about this.
+
+Agent: I hear your concerns and I'm sorry, this has been so disappointing. Your experience is important and I hope the clinic can address it soon if you need anything else or want to try again later, I'm here to help.
+
+Patient: Yeah, I just hope someone really takes this seriously. Thanks for listening, but I really wish I could’ve sorted this out today.
+
+Agent: I understand I'm sorry I couldn't resolve this for you today. Your feedback is important and I hope the clinic follows up soon if you need anything else.  I'm here to help.
+
+Patient: Yeah, I appreciate that. I just really hope someone takes it seriously. Thanks for your time, I guess.
+
+Agent: You're welcome. I truly hope your concerns are addressed soon. If you need anything else, just let me know, be care.
+
+Patient: Thanks, I hope so too. Take care.
+
+Agent: [Agent said nothing or was inaudible]

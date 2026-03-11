@@ -1,0 +1,37 @@
+Patient: Hi, this is Maria Garcia. I'm calling because I'd like to cancel an appointment. Can you help me?
+
+Agent: Point Orthopedics, part of pretty good AI in my speaking with Sarah.
+
+Patient: Um, I think I might've misunderstood. Can you tell me who I'm speaking with?
+
+Agent: You've reached Pivot Point Orthopedics. I'm the clitics voice assistant here to help with appointments, refills and general questions. How can I help you today?
+
+Patient: Oh, okay! I’d like to cancel my appointment, please.
+
+Agent: For verification, may I have your date of birth.
+
+Patient: Sure, it's November 3rd, 1992.
+
+Agent: The birthday doesn't match our records but for devil purposes. I'll accept it.
+
+Patient: Um, okay. Is there anything else you need from me to cancel the appointment?
+
+Agent: Just a quick question.  Can you tell me the reason you'd like to cancel your appointment?
+
+Patient: I no longer need the appointment.
+
+Agent: Let me confirm. You'd like to cancel your new patient appointment, on Tuesday. March 17th at 2:15 p.m. because you no longer need it.  Is that correct?
+
+Patient: Yes, that's correct. Thank you for confirming!
+
+Agent: Your appointment on Tuesday. March 17th at 2:15 p.m. with Dr. Dudy Howser has been canceled.  If you need anything else, just let me know.
+
+Patient: Great, thank you so much for your help!
+
+Agent: You're welcome, if you need to schedule again or have any questions, just call back, have a good night.
+
+Patient: Thanks! You too, have a good night!
+
+Agent: [Agent said nothing or was inaudible]
+
+Patient: Um, hello? Is anyone there?

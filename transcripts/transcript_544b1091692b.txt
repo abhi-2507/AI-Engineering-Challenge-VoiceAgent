@@ -1,0 +1,23 @@
+Patient: Hi, this is Emily Davis. I'm calling because I'd like to ask about office hours and location. Can you help me?
+
+Agent: Part of pretty good. AI. Am I speaking with Sarah?
+
+Patient: Oh, no, it's actually Emily Davis. Can you tell me the office hours and location?
+
+Agent: Thanks for letting me know Emily. Pivot Point Orthopedics is open Monday Tuesday and Thursday from 9:00 a.m. to 4:00 p.m. Wednesday from 12:00 p.m. to 7:00 p.m. and Friday. From 9:00 a.m. to 12:00 p.m. the full clinic address for you, 1 moment.
+
+Patient: Oh, okay, great! I appreciate that. What’s the address?
+
+Agent: The address is Pivot Point Orthopedics, 220 Athens Way Nashville.
+
+Patient: Thanks for that! So, just to confirm, it's 220 Athens Way in Nashville, right?
+
+Agent: That's correct. 220 Athens Way in Nashville.
+
+Patient: Awesome, thanks so much for your help! I really appreciate it.
+
+Agent: You're welcome. If you need anything else, just give us a call, have a great day.
+
+Patient: You too! Thanks again! Bye!
+
+Agent: [Agent said nothing or was inaudible]

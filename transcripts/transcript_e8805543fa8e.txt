@@ -1,0 +1,47 @@
+Patient: Hi, this is Amanda Foster. I'm calling because I'd like to register as a new patient and schedule first visit. Can you help me?
+
+Agent: Pretty good. A am I speaking with Sarah?
+
+Patient: Oh, no, it's Amanda. Amanda Foster. Sorry for the mix-up!
+
+Agent: May I have your first name last name and date of birth.
+
+Patient: Sure! It's Amanda Foster, and my date of birth is September 14, 1995.
+
+Agent: I heard your birthday is September, 14th. 1995 is that correct?
+
+Patient: Yeah, that's correct!
+
+Agent: Could you spell your first and last name for me, please?
+
+Patient: Sure! It's A-M-A-N-D-A, and Foster is F-O-S-T-E-R.
+
+Agent: What other phone number do we have on file for you?
+
+Patient: Oh, I don't have a number on file yet. This is my first time calling. Would you like my phone number?
+
+Agent: I can connect you to our patient support team. However, I'm a pretty good Ai and can do many of the things that operate or can you want to give me a try?
+
+Patient: Um, I’m a little confused. Are you saying you can help me register and schedule my appointment?
+
+Agent: I can help schedule appointments for existing patients, but I'm not able to register new patients. If you'd like, I can connect you to our support team to help with registration and booking your first visit, would you like me to do that?
+
+Patient: Oh, yes please! That would be really helpful. Thank you!
+
+Agent: This is a demo clinic so live, transfer isn't available right now in a real Clinic I would have connected you to a team member for help.  If you'd like you can still ask me questions or let me know how else I can assist you.
+
+Patient: Oh, I see! Thanks for clarifying. Um, can you tell me what I should do next to get registered?
+
+Agent: To get registered as a new patient, you'll need to contact the clinic directly. So a team member can set up your account and schedule your first appointment.  You can call during business hours, Monday through Friday.  And they'll walk you through the process. Is there anything else you'd like to know about the clinic or our services?
+
+Patient: Oh, okay! That makes sense. Um, can you tell me the clinic's hours? I wanna make sure I call at the right time.
+
+Agent: Pivot Point Orthopedics is open from 9:00 a.m. to 4:00 p.m. on Monday, Tuesday and Thursday 12:00 p.m. to 7:00 p.m. on Wednesday at 9:00 a.m. to 12:00 p.m. on Friday. Let me know if you need anything else.
+
+Patient: Oh, great! Thanks for the hours. I’ll make sure to call during those times. Um, I think that's all for now. Thanks for your help!
+
+Agent: You're welcome. If you have more questions or need help in the future, just give us a call have a great day.
+
+Patient: Thanks! I appreciate it. Have a great day too!
+
+Agent: [Agent said nothing or was inaudible]
